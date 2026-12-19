@@ -1,7 +1,7 @@
 {
   "project": "tab5_dx",
   "chip": "esp32p4",
-  "version": "0cd5a9d-dirty",
+  "version": "600b30a-dirty",
   "idfVersion": "v5.5.1",
   "flashMode": "dio",
   "flashFreq": "80m",
@@ -27,9 +27,9 @@
       "name": "app",
       "file": "images/tab5_dx.bin",
       "offset": 65536,
-      "size": 1469472,
-      "sha256": "2b60e6ea42e3e12ee614b3caa58d565a4423793c35c17cbbc6ab6b9cfb9b41fa",
-      "md5": "5db617387c423671f0ce8edce3656fa9"
+      "size": 1471680,
+      "sha256": "09f23b255979a4f3fb014fbc2787d57990b91d941bcde63d034095e3d30eecb4",
+      "md5": "e0787907bf650991aabcb4496c74ceb0"
     }
   ]
 }
